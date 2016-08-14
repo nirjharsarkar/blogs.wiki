@@ -1,1 +1,1 @@
-Welcome to the blogs wiki!
+Welcome to the blogs!
