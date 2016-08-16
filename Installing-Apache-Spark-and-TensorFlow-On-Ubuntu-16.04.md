@@ -85,6 +85,11 @@ If you would like, install _keras_
 
       $ sudo pip install keras
 
+>In one instance,I had issues verifying keras installation 
+      `from keras.models import Model` `Error: nomodule name h5py`
+
+>`sudo pip install h5py` did not work. `sudo apt-get install python-h5py` helped. 
+
 
 #Additional Installs 
 
