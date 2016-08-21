@@ -107,8 +107,19 @@ I followed these steps to install OpenCV binaries for  Computer Vision related l
 	$ make
 	$ sudo make install
 
+Few other installations that were done
+
+        $ sudo pip install Flask
+
+Also installed mudicom for converting dicom to png
+
+        $ apt-get install python-gdcm
+        $ apt-get install dicom3tools
+        $ pip install numpy Pillow mudicom
+
 
 #References
 * <https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get>
 * <https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html>
 * <http://spark.apache.org/docs/latest/>
+* <https://github.com/neurosnap/mudicom/blob/master/docs/install.rst>
